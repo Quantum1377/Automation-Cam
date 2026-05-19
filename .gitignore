@@ -147,6 +147,9 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
+# HandControl — modelo MediaPipe (baixado na 1ª execução)
+handcontrol/models/*.task
+
 # Environments
 .env
 .envrc
